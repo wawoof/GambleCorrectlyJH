@@ -1,0 +1,67 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lotto Calculator</title>
+</head>
+<body>
+  
+  
+<div> 
+  <form> 
+    
+  <label for="LottNameButton"> Lottory name </label>
+  <input type="text" id="LottNameButton" name="LottNameButton" value="ImaginaryLottery">
+
+  <label for="LottPrizeButton"> Lottory prize </label>
+  <input type="text" id="LottPrizeButton" name="LottPrizeButton" value="10000, 200, 100, 10">
+
+  <label for="LottChanceButton"> Lottery chances</label>
+<input type="text" id="LottChanceButton" 
+       value="0.0001,0.002,0.03,0.1">
+
+  <button type="button" id="deleteLast">Delete Last Entry</button>
+  <input type="submit">
+  
+  
+  </form>
+</div> 
+
+
+<br>
+
+<table id="lottoTable" border="1">
+  <tr>
+    <th>Lottery Name</th>
+    <th>Prizes</th>
+    <th>Chances</th>
+  </tr>
+</table>
+
+<br>
+
+<button id="calculateButton">Calculate Best Lottery</button>
+
+<p id="result"></p>
+
+<br>
+
+  <!-- 
+  <table id="LottoListTable"> 
+    <tr>
+      <th> Name </th>
+      <th> prize(s) </th>
+      <th> chance </th>
+      <th> expectedValue </th>
+    </tr>
+   </table>
+
+  -->
+
+
+<script src="javaScript.js"></script>
+</body>
+
+</html>
+
