@@ -1,25 +1,29 @@
 
 
-<!DOCTYPE html>
-<html>
 <head>
   <title>Lotto Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>Lottery Calculator (find the best lottery):</h1>
+  <h6> -   Seperate multiple chances and prizes by comma   -
+  </h6>
 </head>
 <body>
   
   
 <div> 
-  <form> 
-    
-  <label for="LottNameButton"> Lottory name </label>
-  <input type="text" id="LottNameButton" name="LottNameButton" value="ImaginaryLottery">
+  <form id="lottoForm">    
+  <label for="LottNameButton"> Lottery name </label>
+  <input type="text" id="LottNameButton" name="LottNameButton" placeholder="ImaginaryLottery">
 
-  <label for="LottPrizeButton"> Lottory prize </label>
-  <input type="text" id="LottPrizeButton" name="LottPrizeButton" value="10000, 200, 100, 10">
+  <label for="LottPrizeButton"> Lottery prize </label>
+  <input type="text" id="LottPrizeButton" name="LottPrizeButton" placeholder="10000, 200, 100, 10">
 
-  <label for="LottChanceButton"> Lottery chances</label>
+  <label for="LottChanceButton"> Lottery chances: 1 in </label>
 <input type="text" id="LottChanceButton" 
-       value="0.0001,0.002,0.03,0.1">
+       placeholder="98761234, 999888, 90000, 10000">
 
   <button type="button" id="deleteLast">Delete Last Entry</button>
   <input type="submit">
